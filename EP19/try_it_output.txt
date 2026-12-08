@@ -1,0 +1,9 @@
+days: 200   rainy days: 96
+humidity   straight line   S-curve
+    20%         -21%           0%
+    40%          13%           1%
+    65%          56%          61%
+    90%         100%         100%
+   100%         117%         100%
+S-curve crosses 50% at humidity 63%
+temperature line: 13.7 + 1.5 per hour of sun; 8 hours -> 26 degrees

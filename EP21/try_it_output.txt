@@ -1,0 +1,4 @@
+bouncer       stopped  really trouble  precision  recall  innocent stopped  trouble let in
+strict    0.90      18         18         100%      36%            0             32
+normal    0.50      39         33          85%      66%            6             17
+paranoid  0.02     207         48          23%      96%          159              2

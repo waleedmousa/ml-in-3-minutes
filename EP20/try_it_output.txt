@@ -1,0 +1,4 @@
+memoriser: studied questions 100%   new questions 74%
+500 coin-flippers: best on the test 64%   average 50%
+same 'best' model on a fresh test: 47%
+split of 1,000 rows at 70/15/15: 700 150 150
