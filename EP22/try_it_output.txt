@@ -1,0 +1,3 @@
+always says 'fine'     accuracy  99.00%   fraud caught   0/100   false alarms 0
+trained the usual way  accuracy  99.40%   fraud caught  45/100   false alarms 5
+fraud mistakes weighted accuracy  89.27%   fraud caught  88/100   false alarms 1061

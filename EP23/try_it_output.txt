@@ -1,0 +1,5 @@
+fit                         miss on its 20 points   miss on 500 new points
+straight line (degree 1)         0.86                   0.88
+gentle curve (degree 3)          0.36                   0.36
+wiggle monster (degree 15)       0.23                  10.75
+wiggle monster + penalty         0.33                   0.57
