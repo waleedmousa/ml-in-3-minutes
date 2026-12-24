@@ -1,0 +1,6 @@
+dial   threats caught   false alarms   alarms that are real
+0.8     6 of 50           1 of 950     86%
+0.5    43 of 50         165 of 950     21%
+0.2    50 of 50         748 of 950     6%
+AUC (area under the ROC curve): 0.943
+threat scored higher than the safe bag in 94.3% of all 47,500 pairs

@@ -1,0 +1,25 @@
+neighborhoods: 20640
+   round  1: scatter 259,469
+   round  2: scatter 43,265
+   round  5: scatter 14,285
+   round 10: scatter 14,268
+done after 21 rounds: scatter 14,263
+   pin at longitude -116.94, latitude 33.06 with 2,178 neighborhoods
+   pin at longitude -118.14, latitude 34.02 with 8,988 neighborhoods
+   pin at longitude -119.73, latitude 36.14 with 1,742 neighborhoods
+   pin at longitude -121.94, latitude 38.12 with 7,732 neighborhoods
+20 different starts, 5 different final maps. scatter: 14,263, 14,373, 16,559, 16,676, 16,720
+   scatter 14,263: 11 of 20 runs
+   scatter 14,373: 4 of 20 runs
+   scatter 16,559: 2 of 20 runs
+   scatter 16,676: 1 of 20 runs
+   scatter 16,720: 2 of 20 runs
+   1 pins: scatter 177,009
+   2 pins: scatter 26,624
+   3 pins: scatter 18,287
+   4 pins: scatter 14,263
+   5 pins: scatter 10,354
+   6 pins: scatter 8,022
+   7 pins: scatter 6,814
+   8 pins: scatter 6,047
+from 1 pin to 2 the scatter shrinks 6.6 times; from 2 to 3 only 1.5 times

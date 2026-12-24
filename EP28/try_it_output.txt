@@ -1,0 +1,7 @@
+keep one original column: sepal length (cm) 15.6% | petal length (cm) 71.1% | petal width (cm) 13.3%
+keep one new direction:   PC1 95.8% | PC2 3.4% | PC3 0.8%
+PC1 is a blend of all three columns: 0.36 x sepal length (cm) + 0.86 x petal length (cm) + 0.36 x petal width (cm)
+angle between PC1 and PC2: 90 degrees
+digits: 1,797 images, 64 numbers each | new axes needed to keep 90%: 21
+sepal length in millimetres: PC1 now claims 98.7% and points almost straight along that one column
+after putting all three columns on the same scale: PC1 keeps 92.3%
