@@ -1,0 +1,6 @@
+patients: 569 | one exam hides 114 of them
+200 single exams, same model: lowest 85.1%  highest 98.2%  average 92.9%
+five rounds: 92.1  93.0  92.1  87.7  92.9 | average 91.6%
+tiny tree (depth 1)    91.2  92.1  90.4  86.0  87.6 | average 89.5%
+medium tree (depth 3)  92.1  93.0  92.1  87.7  92.9 | average 91.6%
+big tree (no limit)    93.0  94.7  93.9  91.2  94.7 | average 93.5%

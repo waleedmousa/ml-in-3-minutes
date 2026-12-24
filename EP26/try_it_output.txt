@@ -1,0 +1,10 @@
+neighborhoods: 20640 | train 15480 | test 5160
+one tree alone: off by $73,300
+jury of   1: off by $77,000
+jury of  10: off by $53,600
+jury of 100: off by $50,500
+leaves per jury tree, on average: 9429
+relay of    1: off by $101,500
+relay of   10: off by $69,500
+relay of  100: off by $52,500
+relay of 1000: off by $47,700
